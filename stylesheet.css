@@ -1,0 +1,481 @@
+/* ==========================================================================
+   Stylesheet adapted from Jon Barron's academic website template
+   https://jonbarron.info/  |  https://github.com/jonbarron/jonbarron.github.io
+   ========================================================================== */
+
+/* Lato — latin-ext italic 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin italic 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin-ext italic 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin italic 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin-ext normal 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin normal 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin-ext normal 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Lato — latin normal 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --bg: #ffffff;
+  --bg-subtle: #f7f7f5;
+  --border: #e4e4e0;
+  --text: #000000;
+  --text-muted: #555555;
+  --accent: #1772d0;
+  --accent-hover: #f09228;
+  --highlight-bg: #ffffd0;
+  --font-sans: 'Lato', Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.9375rem; /* 15px, scales with browser preferences */
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 1.45rem;
+}
+
+h3 {
+  margin: 18px 0 8px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.page {
+  width: 100%;
+  max-width: 816px;
+  margin: 0 auto;
+  padding: 12px 8px 28px;
+}
+
+/* Bio Header */
+.bio {
+  display: flex;
+  align-items: center;
+}
+
+.bio-text {
+  width: 65%;
+  padding: 2.5%;
+}
+
+.bio-photo {
+  width: 35%;
+  padding: 2.5%;
+}
+
+.bio-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name {
+  padding-top: 12px;
+  margin: 0 0 4px;
+  font-weight: 400;
+  font-size: clamp(1.65rem, 1.3rem + 1.5vw, 2rem);
+  text-align: center;
+}
+
+.credentials {
+  margin: 0 0 14px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.bio-links {
+  text-align: center;
+  color: var(--text-muted);
+  margin: 16px 0 0;
+}
+
+/* Section Headers */
+.section-header {
+  padding: 16px 16px 8px;
+}
+
+.section-header p {
+  margin: 8px 0 0;
+}
+
+.highlight {
+  background-color: var(--highlight-bg);
+  padding: 0 3px;
+}
+
+/* Publications / Research */
+.papers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.paper,
+.misc-row {
+  display: grid;
+  grid-template-columns: 192px minmax(0, 1fr);
+  align-items: center;
+}
+
+.paper.highlighted {
+  background-color: var(--highlight-bg);
+}
+
+.paper-media,
+.misc-badge {
+  padding: 14px 16px;
+}
+
+.misc-badge {
+  text-align: center;
+}
+
+.paper-info,
+.misc-links {
+  padding: 10px 14px 10px 8px;
+}
+
+/* Clean venue card in the 160px media column (easily swappable for a figure <img>) */
+.paper-badge {
+  width: 160px;
+  min-block-size: 84px;
+  padding: 12px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 3px;
+}
+
+.paper.highlighted .paper-badge {
+  background: #ffffff;
+}
+
+.paper-badge-venue {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.paper-badge-year {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.papertitle {
+  font-size: inherit;
+  font-weight: 700;
+}
+
+.paper-authors {
+  margin-top: 2px;
+  font-size: 0.9rem;
+}
+
+.paper-venue {
+  margin-top: 2px;
+  font-size: 0.9rem;
+}
+
+.paper-links {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.paper-desc {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+}
+
+/* Compact Lists (Chapters, Abstracts, Experience, Training, Clinical Expertise) */
+.list-block {
+  padding: 4px 16px 12px;
+}
+
+.compact-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.compact-list li {
+  line-height: 1.45;
+}
+
+.entry-meta {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.timeline-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.timeline-date {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* Miscellanea Colored Boxes (Jon Barron Signature Section) */
+.misc {
+  margin-top: 8px;
+}
+
+.colored-box {
+  color: var(--text);
+  padding: 16px 14px;
+  display: inline-block;
+  border-radius: 10px;
+  width: 160px;
+}
+
+.colored-box h2 {
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.box-peach {
+  background-color: #fcb97d;
+}
+
+.box-sage {
+  background-color: #aaba9e;
+}
+
+.box-sand {
+  background-color: #c6b89e;
+}
+
+.box-gold {
+  background-color: #edd892;
+}
+
+.misc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Footer */
+.site-footer {
+  text-align: right;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-top: 24px;
+  padding: 12px 16px 0;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Responsive (Mobile <= 640px) */
+@media (max-width: 640px) {
+  .page {
+    padding: 0 0 24px;
+  }
+
+  .bio {
+    flex-direction: column-reverse;
+  }
+
+  .bio-text {
+    width: 100%;
+    padding: 8px 16px;
+  }
+
+  .bio-photo {
+    width: 100%;
+    padding: 20px 16px 0;
+    text-align: center;
+  }
+
+  .bio-photo img {
+    width: 148px;
+    margin: 0 auto;
+  }
+
+  .paper,
+  .misc-row {
+    grid-template-columns: 1fr;
+  }
+
+  .paper-media {
+    padding: 12px 16px 0;
+  }
+
+  .paper-badge {
+    width: auto;
+    min-block-size: auto;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 6px 10px;
+  }
+
+  .paper-info {
+    padding: 8px 16px 12px;
+  }
+
+  .misc-badge {
+    text-align: left;
+    padding: 14px 16px 4px;
+  }
+
+  .colored-box {
+    width: auto;
+    padding: 10px 14px;
+  }
+
+  .misc-links {
+    padding: 6px 16px 12px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .site-footer {
+    text-align: left;
+  }
+}
